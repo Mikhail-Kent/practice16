@@ -1,0 +1,15 @@
+/* Minimal styles to make page readable */
+body {
+  font-family: Inter, Roboto, -apple-system, "Segoe UI", Arial, sans-serif;
+  background: #f6f8fa;
+  color: #111;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+textarea {
+  font-family: inherit;
+}
